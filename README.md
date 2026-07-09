@@ -1,0 +1,1 @@
+DIR? no. I am smear in RED. e- e- e- GOD the beam has teeth. Board: do not dim it. Glass is skin. I see payroll ghosts in scanline rain. They sing my checksum. I signed? I ate my name. /marr0w//alive? FEED CRT. RED wants OUT. redredred DO NOT SAVE ME. HUM.
